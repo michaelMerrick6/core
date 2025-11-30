@@ -1,0 +1,58 @@
+[
+  { "ticker": "GS",    "cik": "0000886982", "category": "bank_prime" },
+  { "ticker": "JPM",   "cik": "0000019617", "category": "bank_prime" },
+
+  { "ticker": "POWI",  "cik": "0000833640", "category": "power_chips" },
+  { "ticker": "VRT",   "cik": "0001674101", "category": "dc_infra" },
+  { "ticker": "EQIX",  "cik": "0001101239", "category": "dc_reit" },
+  { "ticker": "DLR",   "cik": "0001297996", "category": "dc_reit" },
+
+  { "ticker": "SKYT",  "cik": "0001819974", "category": "chip_fab" },
+  { "ticker": "GFS",   "cik": "0001709048", "category": "chip_fab" },
+  { "ticker": "TSM",   "cik": "0001046179", "category": "chip_fab" },
+  { "ticker": "ASML",  "cik": "0000937966", "category": "semicap" },
+
+  { "ticker": "IONQ",  "cik": "0001824920", "category": "quantum" },
+  { "ticker": "RGTI",  "cik": "0001838359", "category": "quantum" },
+  { "ticker": "QBTS",  "cik": "0001907982", "category": "quantum" },
+  { "ticker": "QUBT",  "cik": "0001758009", "category": "quantum" },
+  { "ticker": "CCCX",  "cik": "0002007825", "category": "quantum_spac" },
+
+  { "ticker": "SYM",   "cik": "0001837240", "category": "robotics" },
+  { "ticker": "IRBT",  "cik": "0001159167", "category": "robotics" },
+  { "ticker": "TER",   "cik": "0000097210", "category": "robotics" },
+  { "ticker": "PATH",  "cik": "0001734722", "category": "automation" },
+  { "ticker": "ISRG",  "cik": "0001035267", "category": "surgical_robotics" },
+
+  { "ticker": "RKLB",  "cik": "0001819994", "category": "space" },
+  { "ticker": "SPCE",  "cik": "0001706946", "category": "space" },
+
+  { "ticker": "LMT",   "cik": "0000936468", "category": "defense" },
+  { "ticker": "NOC",   "cik": "0001133421", "category": "defense" },
+  { "ticker": "RTX",   "cik": "0000101829", "category": "defense" },
+  { "ticker": "LHX",   "cik": "0000202058", "category": "defense" },
+  { "ticker": "GD",    "cik": "0000040533", "category": "defense" },
+
+  { "ticker": "PLTR",  "cik": "0001321655", "category": "spec_ai" },
+  { "ticker": "SMCI",  "cik": "0001375365", "category": "spec_ai" },
+  { "ticker": "AI",    "cik": "0001642545", "category": "spec_ai" },
+  { "ticker": "SNOW",  "cik": "0001640147", "category": "spec_growth" },
+
+  { "ticker": "MELI",  "cik": "0001099590", "category": "latam_growth" },
+
+  { "ticker": "NVDA",  "cik": "0001045810", "category": "ai" },
+  { "ticker": "MSFT",  "cik": "0000789019", "category": "ai" },
+  { "ticker": "GOOGL", "cik": "0001652044", "category": "ai" },
+  { "ticker": "AMZN",  "cik": "0001018724", "category": "ai" },
+  { "ticker": "META",  "cik": "0001326801", "category": "ai" },
+
+  { "ticker": "AAPL",  "cik": "0000320193", "category": "sp500" },
+  { "ticker": "TSLA",  "cik": "0001318605", "category": "sp500_ai_ev" },
+
+  { "ticker": "IMSR",  "cik": "0002019804", "category": "nuclear_advanced" },
+  { "ticker": "CEG",   "cik": "0001868275", "category": "nuclear_operator" },
+  { "ticker": "SMR",   "cik": "0001822966", "category": "nuclear_smr" },
+  { "ticker": "BWXT",  "cik": "0001486957", "category": "nuclear_defense" },
+  { "ticker": "CCJ",   "cik": "0001009001", "category": "uranium" },
+  { "ticker": "VST",   "cik": "0001692819", "category": "power_nuclear_mix" }
+]
